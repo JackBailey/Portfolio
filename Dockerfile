@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 node:20-slim AS base
+FROM --platform=linux/amd64 node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 
